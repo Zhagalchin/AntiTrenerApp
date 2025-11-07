@@ -45,6 +45,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.androidx.compose.ui.viewbinding)
     implementation(libs.coil.network.okhttp) // Only available on Android/JVM.
     implementation(libs.coil.network.ktor2)
     implementation(libs.coil.network.ktor3)
